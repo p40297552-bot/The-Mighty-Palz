@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legendary Codex of the Palz</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=MedievalSharp&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Cinzel Decorative', serif;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fdf6e3;
+  }
+  h1, h2, h3 {
+    font-family: 'MedievalSharp', cursive;
+    text-shadow: 0 0 8px #d4af37;
+  }
+  section {
+    padding: 50px 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    background: rgba(0,0,0,0.5);
+    border: 2px solid #cd7f32;
+    border-radius: 15px;
+  }
+  .hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 3em;
+    color: gold;
+  }
+  .hero p {
+    font-size: 1.5em;
+    margin-top: 20px;
+    color: #ffd700;
+  }
+  .knight-card {
+    display: flex;
+    margin: 2rem 0;
+    padding: 1rem;
+    border: 2px solid #cd7f32;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.6);
+    transition: transform 0.5s ease-in-out;
+  }
+  .knight-card:hover { transform: scale(1.05); }
+  .knight-card img {
+    width: 200px;
+    margin-right: 2rem;
+    border: 2px solid gold;
+    border-radius: 8px;
+    box-shadow: 0 0 10px gold;
+  }
+  ul { list-style-type: none; padding-left: 0; }
+  .codex-rule {
+    margin: 1rem 0;
+    padding-left: 1rem;
+    position: relative;
+  }
+  .codex-rule::before {
+    content: "⚔️";
+    position: absolute;
+    left: -1.5em;
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+    border-top: 2px solid #cd7f32;
+  }
+  footer nav a {
+    margin: 0 10px;
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  footer nav a:hover { text-shadow: 0 0 5px #ffd700; }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <h1>The Legendary Codex of the Palz: Knights of Valor and Power</h1>
+  <p>An epic fellowship forged in steel, sorcery, and wrath.</p>
+</section>
+
+<!-- Sacred Fellowship -->
+<section id="fellowship">
+  <h2>The Sacred Fellowship</h2>
+
+  <div class="knight-card">
+    <img src="Marco.jpeg" alt="Marco">
+    <div>
+      <h3>Marco – High Warden and Master of Dark Magic</h3>
+      <p>Marco is no mere knight; he wields the strength of his word and the forbidden might of dark sorcery. His muscles are steel, his will unyielding, and his command of shadowed magic strikes terror into the hearts of his foes. Upon his shoulder rests Nova, a brown-furred feline with eyes of molten amber, whose gaze pierces deceit and whose claws strike with the swiftness of fate.</p>
+    </div>
+  </div>
+
+  <div class="knight-card">
+    <img src="Mattia.jpeg" alt="Mattia">
+    <div>
+      <h3>Mattia – Shieldbearer and Earthshaker</h3>
+      <p>Mattia is the immovable heart of the Palz, a knight whose very presence bends the earth to his will. Towering like a mountain and clad in iron, his arms wield the power of the earth itself. By his side bounds Lego, a massive bull terrier of ancient lineage, whose growl shakes the battlefield and whose jaws strike with the fury of storms. Together they form an unbreakable shield.</p>
+    </div>
+  </div>
+
+  <div class="knight-card">
+    <img src="riccardo.jpeg" alt="Riccardo">
+    <div>
+      <h3>Riccardo – Blade of Shadows and Avatar of Wrath</h3>
+      <p>Riccardo is the unchained tempest, the furious blade whose rage fuels both skill and strategy. His companion, Willy, a brown-furred cat with eyes gleaming like starlight, mirrors his ferocity, stalking unseen, ready to strike. He is the inferno incarnate, the untamable storm whose wrath is law, whose blade is judgment, and whose fury will be sung of for ages untold.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Codex -->
+<section id="codex">
+  <h2>The Codex of Palz</h2>
+  <ul>
+    <li class="codex-rule">Honor Above All – Let no knight stain his soul with falsehood.</li>
+    <li class="codex-rule">Brotherhood Eternal – No Palz knight shall abandon a brother.</li>
+    <li class="codex-rule">Valor in Combat – Courage is not the absence of fear.</li>
+    <li class="codex-rule">Wisdom in Counsel – Matters of consequence are spoken within the circle.</li>
+    <li class="codex-rule">Quest for Glory – Fame is but the shadow of true deeds.</li>
+    <li class="codex-rule">Guardians of the Weak – Power unclaimed to protect the helpless is naught.</li>
+  </ul>
+</section>
+
+<!-- Sacred Rites -->
+<section id="rituals">
+  <h2>Sacred Rites and Rituals</h2>
+  <h3>Oath of Steel, Spirit, and Fury</h3>
+  <p>Each knight pledges sword, shield, life, and mystical essence. Their companions—Nova, Lego, and Willy—are bound by mystical oath to serve and protect.</p>
+  <h3>Feast of the Brotherhood</h3>
+  <p>At the full moon, knights and beasts gather in hall and firelight, recounting deeds, renewing oaths, and planning quests that will shake the earth.</p>
+  <h3>Trial of Shadows and Wrath</h3>
+  <p>Every knight faces a challenge of cunning, courage, strength, or fury to prove worth. Riccardo and Willy teach wrathful assault; Mattia and Lego guard the threshold and manipulate earth; Marco and Nova oversee both word and dark sorcery.</p>
+</section>
+
+<!-- Legendary Note -->
+<section id="legendary-note">
+  <h2>Legendary Note</h2>
+  <ul>
+    <li><strong>Nova:</strong> unveils hidden truths and augments Marco’s dark magic.</li>
+    <li><strong>Lego:</strong> rallies courage, fortifies earth, and strikes fear into enemies’ hearts.</li>
+    <li><strong>Willy:</strong> channels Riccardo’s anger, turning wrath into unstoppable force.</li>
+  </ul>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Legendary Codex of the Palz</p>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#fellowship">Fellowship</a>
+    <a href="#codex">Codex</a>
+    <a href="#rituals">Rituals</a>
+    <a href="#legendary-note">Legendary Note</a>
+  </nav>
+</footer>
+
+<script>
+  // Simple smooth scrolling for anchors
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click', function(e){
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({behavior: 'smooth'});
+    });
+  });
+</script>
+
+</body>
+</html>
+
